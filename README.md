@@ -1,6 +1,6 @@
 <h2 align="center">Reko - Modular Discord Bot</h2>
 <p align="center">
-  <img src="https://img.shields.io/badge/license-MIT-success?style=for-the-badge" /> 
+  <img src="https://img.shields.io/badge/license-All%20Rights%20Reserved-red?style=for-the-badge" /> 
   <img src="https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Discord.js-v14-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white" /> 
@@ -14,16 +14,16 @@
 ## 🖼 Project Preview
 
 <p align="center">
-  <img src="Reko-bot/assets/reko-settings.jpeg" width="700" />
+  <img src="Reko-bot/assets/reko-banner.jpeg" width="700" />
 </p>
 
-*A modular Discord bot engine engineered for scalability, clean server configuration, and dual-layer audit logging.*
+*A proprietary modular Discord bot engine engineered for scalability, clean server configuration, and dual-layer audit logging.*
 
 ---
 
 ## 🧠 Project Details
 
-This project represents a **Modular Discord Bot Engine**, designed as a scalable and customizable management foundation with a clean administrative flow.
+This project represents a **Modular Discord Bot Engine**, designed as a scalable and proprietary community management system with a clean administrative flow.
 
 It focuses on plug-and-play module architecture, persistent cloud configuration, and transparent server monitoring through a modern Discord UI.
 
@@ -52,6 +52,10 @@ It focuses on plug-and-play module architecture, persistent cloud configuration,
 ---
 
 #### 📊 Dual-Layer Audit Logging (`logging`)
+<p align="center">
+  <img src="Reko-bot/assets/reko-logging.jpeg" width="600" />
+</p>
+
 - Automatically records **chat messages** (create, edit, delete), **slash commands** (executor, channel, options), and **server events** (member join/leave, bans, voice activity, channel updates)
 - Writes real-time human-readable `.log` streams (`chat.log`, `commands.log`, `events.log`) per guild under `Logs/<guildId>/`
 - Mirrors structured audit records to MongoDB Atlas with a built-in **30-day TTL auto-cleanup index**
@@ -81,16 +85,12 @@ It focuses on plug-and-play module architecture, persistent cloud configuration,
 ---
 
 #### 📈 Leveling & Economy (`leveling` & `economy`)
+<p align="center">
+  <img src="Reko-bot/assets/reko-leveling.jpeg" width="600" />
+</p>
+
 - **Leveling**: Activity-based XP progression, customizable XP multipliers, and ignored channel lists
 - **Economy**: Virtual server currency, configurable daily rewards (`dailyAmount`), and member balances
-
----
-
-### 🛠️ Setup & Configuration
-
-- Clone the repository and install dependencies via `npm install`
-- Configure `DISCORD_TOKEN`, `CLIENT_ID`, and `MONGO_URI` inside `.env`
-- Register slash commands with `npm run deploy` and start the bot with `npm run dev`
 
 ---
 
@@ -101,18 +101,19 @@ It focuses on plug-and-play module architecture, persistent cloud configuration,
 - 🟢 Node.js (`util.styleText` native CLI styling)
 - 🍃 MongoDB Atlas & Mongoose
 
-👉 Architecture and custom HUD branding fully designed from scratch.
+👉 Architecture, codebase, and custom HUD branding fully designed and owned by **danislw**.
 
 ---
 
 ## 📄 License
 
-MIT License
+**Proprietary - All Rights Reserved**
 
-You are free to use, modify, and distribute this software in personal or commercial projects under the terms of the MIT license.
+Copyright © 2026 **DaniSLW**.  
+This project is proprietary software. No permission is granted to copy, modify, distribute, host, or use any part of the source code, architecture, or visual assets without explicit written permission from the author. See the [LICENSE](LICENSE) file for full terms.
 
 ---
 
 <p align="center">
-Designed as a clean and scalable Discord bot foundation.
+Designed and engineered as a proprietary Discord bot platform.
 </p>
